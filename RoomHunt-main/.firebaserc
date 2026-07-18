@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "roomhunt",
+    "prod": "roomhunt",
+    "staging": "roomhunt-staging"
+  }
+}
